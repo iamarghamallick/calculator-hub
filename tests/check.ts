@@ -1,0 +1,2 @@
+import {tools} from '../config/registry.ts';import {calculate} from '../lib/core.ts';import {expected} from './expected.ts';for(const [i,t] of tools.entries()){const x=Object.values(calculate(t,t.fields.map(f=>f.initial)).values)[0];if(Math.abs(x-expected[i])>.01)throw Error(t.slug+' '+x+' expected '+expected[i])}console.log(tools.length,'passed')
+import {edges} from './edge.ts'; edges(); console.log('Edge checks passed')

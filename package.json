@@ -1,0 +1,42 @@
+{
+  "name": "calculator-hub",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build --webpack && node cache.mjs",
+    "lint": "eslint app components config lib",
+    "format": "prettier --write app components lib config tests",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run tests/math.test.ts",
+    "e2e": "playwright test",
+    "verify": "node tests/check.ts",
+    "prebuild": "node og.ts"
+  },
+  "dependencies": {
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "next-mdx-remote": "latest",
+    "lucide-react": "latest",
+    "sharp": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "typescript": "latest",
+    "tailwindcss": "latest",
+    "@tailwindcss/postcss": "latest",
+    "eslint": "^9",
+    "eslint-config-next": "latest",
+    "prettier": "latest",
+    "vitest": "latest",
+    "@playwright/test": "latest",
+    "@lhci/cli": "latest",
+    "serve": "latest"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

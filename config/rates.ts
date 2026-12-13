@@ -1,0 +1,1 @@
+export const rates={asOf:'2026-12-13',taxYear:'India FY 2025–26 historical illustration',gst:[0,5,12,18,28,40],ppf:7.1,fd:7,fx:[1,85,92,110],old:{deduction:50000,rebate:500000,bands:[[250000,0],[500000,5],[1000000,20],[Infinity,30]]},modern:{deduction:75000,rebate:1200000,bands:[[400000,0],[800000,5],[1200000,10],[1600000,15],[2000000,20],[2400000,25],[Infinity,30]]},cess:4}

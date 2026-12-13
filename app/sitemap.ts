@@ -1,0 +1,1 @@
+import {paths,alternates} from '../config/site';export const dynamic='force-static';export default function sitemap(){return paths.flatMap(p=>[false,true].map(h=>{const a=alternates(p,h);return {url:a.canonical,alternates:{languages:a.languages}}}))}

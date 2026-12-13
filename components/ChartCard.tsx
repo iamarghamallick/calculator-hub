@@ -1,0 +1,3 @@
+export default function ChartCard({rows}:{rows:number[][]}){
+ const principal=rows.reduce((s,r)=>s+r[1],0),interest=rows.reduce((s,r)=>s+r[2],0)
+ return <div className="row"><div className="size-20 rounded-full" style={{background:'conic-gradient(#5ce4c5 '+100*principal/(principal+interest)+'%,#fec878 0)'}} role="img" aria-label="Principal in green, interest in orange"/><div>Principal / interest<br/>Balance by month<svg width="150" height="54" aria-label="Declining loan balance"><polyline stroke="#5ce4c5" fill="none" points={'0,2 '+rows.map((r,i)=>[(i+1)*150/rows.length,52-50*r[3]/principal].join(',')).join(' ')}/></svg></div></div>}
